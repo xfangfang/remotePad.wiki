@@ -1,0 +1,37 @@
+# How Does This Plugin Work
+
+By hooking certain functions, remotePad makes the game believe that additional controllers are connected to your console. It simulates the behavior of real controllers by transmitting controller data via WebSocket or USB.
+
+# Adapting to More Clients
+
+remotePad uses JSON-RPC over WebSocket as its communication protocol and provides a simple webpage by default to simulate a controller.
+
+Here is an example of a WebSocket message. You can use any WebSocket-enabled client to send this message to simulate a controller:
+
+```json
+{"id":1,"method":"u","params":[0,0,128,128,128,128,0,0]}
+```
+
+The eight numbers in the `params` array represent:
+Controller index (0,1,2,3), controller button values, left stick's x, y coordinates, right stick's x, y coordinates, and the pressing states of L2 and R2.
+
+1. For controller button values, please refer to: [orbis/_types/pad.h](https://github.com/OpenOrbis/OpenOrbis-PS4-Toolchain/blob/6929bafac0b565692ed61e66032a79185ee9cf65/include/orbis/_types/pad.h#L15-L36)
+If multiple buttons are pressed simultaneously, you need to AND their values together.  
+2. The range for stick coordinates is 0~255, with 128 representing the center position.  
+3. The range for trigger buttons is 0~255, with 0 representing not pressed and 255 representing fully pressed.  
+4. Note: When pressing trigger buttons, you need to set the controller button values simultaneously; otherwise, the game might not recognize it correctly.
+
+Now you can easily create a RemotePad client on devices like the Switch, PS Vita, 3DS, etc., or modify the existing web client to implement some interesting control methods.
+Feel free to submit an issue to share your creations with the community.
+
+# Adapting to Other Protocols
+
+remotePad separates the protocol part into what it calls a "driver." You can easily implement a new driver to adapt to other protocols. Here's an example:
+
+For instance, if you want to implement a UDP-based protocol to minimize controller latency as much as possible:
+1. Copy `src/pad/dummy.c` to `src/pad/udp.c`.
+2. Rename the `dummyDriver` variable to `udpDriver`. Similarly, change other function names to have a `udp` prefix.
+3. Implement your UDP service in the `udpInit` function. (Note that you need to create a new thread to run the UDP service.)
+4. Refer to `ws.c` to implement the remaining functions.
+5. Add your `udpDriver` to the `padDrivers` list in `pad.c`.
+6. Configure `remote_pad.ini` to use your driver.
