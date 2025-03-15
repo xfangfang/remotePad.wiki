@@ -21,6 +21,7 @@ Global settings are placed under `[default]`, and game-specific settings are pla
 ```ini
 [default]
 ; You can configure the username for each controller
+; The length of the name should be within the range of [3-16] characters.
 user0_name=Alice
 user1_name=Bob
 user2_name=Candy
@@ -33,6 +34,8 @@ user1_driver=usb
 ; You can disable a specific controller
 user0_enabled=0
 ```
+
+**Note:** Generally, remotePad only simulates three controllers. However, when you set the ID of one controller to be the same as the main user, all four virtual controllers will be activated, and the input data from the physical controller connected to the console will be ignored. Check the next section for more information
 
 # Improving Game Compatibility
 For some games, remotePad's virtual controllers may not be recognized properly, or they may be recognized but not function correctly. You can try the following solutions:
