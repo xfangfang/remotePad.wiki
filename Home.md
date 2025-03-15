@@ -7,7 +7,9 @@ This plugin was primarily developed to enable the use of third-party controllers
 
 The PS4's local multiplayer mode supports up to 4 players. By default, this plugin will automatically occupy any empty player slots.  
 
-For example, if you have connected two DS4 controllers to the PS4 and launched a game that supports local 4-player mode, you can use remotePad to simulate the remaining two controllers. If you need to control all players via remotePad, please refer to the later sections for necessary configuration file modifications.
+For example, if you have connected two DS4 controllers to the PS4 and launched a game that supports local 4-player mode, you can use remotePad to simulate the remaining two controllers. 
+
+If you need to control all 4 players via remotePad or connect third-party controllers directly via USB, please refer to the later sections for the necessary configuration file modifications.
 
 # How to Use?
 Place `remote_pad.prx` in the `/data/GoldHEN/plugins` folder, then configure it by referring to the usage: [GoldHEN_Plugins#quick-start](https://github.com/GoldHEN/GoldHEN_Plugins_Repository?tab=readme-ov-file#quick-start)
