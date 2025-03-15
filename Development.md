@@ -16,7 +16,7 @@ The eight numbers in the `params` array represent:
 Controller index (0,1,2,3), controller button values, left stick's x, y coordinates, right stick's x, y coordinates, and the pressing states of L2 and R2.
 
 1. For controller button values, please refer to: [orbis/_types/pad.h](https://github.com/OpenOrbis/OpenOrbis-PS4-Toolchain/blob/6929bafac0b565692ed61e66032a79185ee9cf65/include/orbis/_types/pad.h#L15-L36)
-If multiple buttons are pressed simultaneously, you need to AND their values together.  
+If multiple buttons are pressed simultaneously, you need to ADD their values together.  
 2. The range for stick coordinates is 0~255, with 128 representing the center position.  
 3. The range for trigger buttons is 0~255, with 0 representing not pressed and 255 representing fully pressed.  
 4. Note: When pressing trigger buttons, you need to set the controller button values simultaneously; otherwise, the game might not recognize it correctly.
