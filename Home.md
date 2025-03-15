@@ -9,7 +9,10 @@ Additionally, you can connect third-party controllers to indirectly control the 
 
 remotePad will support more connection methods, such as directly controlling via USB-connected third-party controllers or through other protocols. If you're interested, feel free to check out [[Development]].
 
-**Note:** Do not connect new controllers to the PS4 while a game is running, as this may cause the game to crash.
+**Note1:** Do not connect new controllers to the PS4 while a game is running, as this may cause the game to crash.
+
+**Note2:** Since remotePad is a game plugin, the virtual controllers only work within the game and not on the system interface.
+
 
 # Configuration File
 You can configure `/data/GoldHEN/remote_pad.ini` to modify the plugin's behavior.  
