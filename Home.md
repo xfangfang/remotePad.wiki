@@ -1,6 +1,15 @@
 Welcome to the remotePad wiki!
 
-# How to Use
+# What is this for?
+This GoldHEN plugin allows up to 4 players to connect to the PS4 through network or USB(WIP) and control it.
+
+This plugin was primarily developed to enable the use of third-party controllers or smartphones for playing local multiplayer games, as there's no need to spend extra money on additional DS4 controllers.
+
+The PS4's local multiplayer mode supports up to 4 players. By default, this plugin will automatically occupy any empty player slots.  
+
+For example, if you have connected two DS4 controllers to the PS4 and launched a game that supports local 4-player mode, you can use remotePad to simulate the remaining two controllers. If you need to control all players via remotePad, please refer to the later sections for necessary configuration file modifications.
+
+# How to Use?
 Place `remote_pad.prx` in the `/data/GoldHEN/plugins` folder, then configure it by referring to the usage: [GoldHEN_Plugins#quick-start](https://github.com/GoldHEN/GoldHEN_Plugins_Repository?tab=readme-ov-file#quick-start)
 
 After successfully installing remotePad, when you launch a game, a notification will pop up displaying the server address of remotePad. You can access the server using a browser on your phone or computer to remotely control the console. 
