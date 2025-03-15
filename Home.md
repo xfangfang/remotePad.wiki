@@ -1,1 +1,53 @@
 Welcome to the remotePad wiki!
+
+# How to Use
+Place `remote_pad.prx` in the `/data/GoldHEN/plugins` folder, then configure it by referring to the usage: [GoldHEN_Plugins#quick-start](https://github.com/GoldHEN/GoldHEN_Plugins_Repository?tab=readme-ov-file#quick-start)
+
+After successfully installing remotePad, when you launch a game, a notification will pop up displaying the server address of remotePad. You can access this service page using a browser on your phone or computer to remotely control the console. 
+
+Additionally, you can connect third-party controllers to indirectly control the console through the webpage.
+
+remotePad will support more connection methods, such as directly controlling via USB-connected third-party controllers or through other protocols. If you're interested, feel free to check out [[Development]].
+
+**Note:** Do not connect new controllers to the PS4 while a game is running, as this may cause the game to crash.
+
+# Configuration File
+You can configure `/data/GoldHEN/remote_pad.ini` to modify the plugin's behavior.  
+Global settings are placed under `[default]`, and game-specific settings are placed under `[GameID]`.
+
+```ini
+[default]
+; You can configure the username for each controller
+user0_name=Alice
+user1_name=Bob
+user2_name=Candy
+user3_name=Dave
+
+; You can configure the driver for each controller (not yet supported)
+user1_driver=usb
+
+[WILI00000]
+; You can disable a specific controller
+user0_enabled=0
+```
+
+# Improving Game Compatibility
+For some games, remotePad's virtual controllers may not be recognized properly, or they may be recognized but not function correctly. You can try the following solutions:
+
+1. Create a new user on the console. Use `Apollo Save Tool` or other software to check the `userId` of this user. If using `Apollo`, you can find the `userID` on the `About` page. You need to convert it from hexadecimal to decimal.
+<img width="477" alt="Apollo" src="https://github.com/user-attachments/assets/24d245f2-b15e-49ae-a782-0cb852b7a7fa" />
+
+https://www.rapidtables.com/convert/number/hex-to-decimal.html?x=167AE464
+
+2. Configure this user's `userId` in `remote_pad.ini`.
+    ```ini
+    [default]
+    user0_id=377152612
+    ```
+
+3. Press and hold the PS button, then navigate to the "Power" menu and select "Switch User"，switch between users on the console to ensure the newly created user is `Logged in`.
+<img width="474" alt="users" src="https://github.com/user-attachments/assets/827e8221-94e8-48d5-90d9-7d7473c7aeda" />
+
+4. Use the main account to enter the game as usual.
+
+If you need to simulate multiple users, repeat steps 1-3 above. Steps 1 and 2 only need to be configured once, while step 3 needs to be performed once after each boot.
