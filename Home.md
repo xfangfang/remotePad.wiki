@@ -68,3 +68,8 @@ https://www.rapidtables.com/convert/number/hex-to-decimal.html?x=167AE464
 4. Use the main account to enter the game as usual.
 
 If you need to simulate multiple users, repeat steps 1-3 above. Steps 1 and 2 only need to be configured once, while step 3 needs to be performed once after each boot.
+
+As you might understand, by configuring the UserId, the game will bind the system's user to the virtual controller of remotePad instead of the physically connected controller. 
+
+So, what will happen when we set the UserId of the primary user?   
+The game controls will be entirely taken over by remotePad. Now, you can deploy a `remotePlay` service on your own using a capture card and port forwarding.
