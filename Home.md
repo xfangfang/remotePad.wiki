@@ -73,3 +73,5 @@ As you might understand, by configuring the UserId, the game will bind the syste
 
 So, what will happen when we configure the current user's UserId to one of the users on the `remote_pad.ini`?
 ﻿The game controls will be entirely taken over by remotePad. Now, you can deploy a `remotePlay` service on your own using a capture card and port forwarding.
+
+Imagine this: you buy a capture card, expose remotePad's WebSocket service to the public internet, and then play local multiplayer games remotely with three friends via some screen-sharing tool. This could be considered an even more "Remote" Play than Sony's official RemotePlay.
