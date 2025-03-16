@@ -71,5 +71,5 @@ If you need to simulate multiple users, repeat steps 1-3 above. Steps 1 and 2 on
 
 As you might understand, by configuring the UserId, the game will bind the system's user to the virtual controller of remotePad instead of the physically connected controller. 
 
-So, what will happen when we set the UserId of the primary user?   
-The game controls will be entirely taken over by remotePad. Now, you can deploy a `remotePlay` service on your own using a capture card and port forwarding.
+So, what will happen when we configure the current user's UserId to one of the users on the `remote_pad.ini`?
+﻿The game controls will be entirely taken over by remotePad. Now, you can deploy a `remotePlay` service on your own using a capture card and port forwarding.
