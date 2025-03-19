@@ -28,7 +28,7 @@ remotePad will support more connection methods, such as directly controlling via
 
 **Note1:** Do not connect new controllers to the PS4 while a game is running, as this may cause the game to crash.
 
-**Note2:** Since remotePad is a game plugin, the virtual controllers only work within the game and not on the system interface.
+**Note2:** Since remotePad is a game plugin, the virtual controllers only work within the game and not on the system menu.
 
 
 # Configuration File
