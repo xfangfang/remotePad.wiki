@@ -22,7 +22,7 @@ Place `remote_pad.prx` in the `/data/GoldHEN/plugins` folder, then configure it 
 
 After successfully installing remotePad, when you launch a game, a notification will pop up displaying the server address of remotePad. You can access the server using a browser on your phone or computer to remotely control the console. 
 
-Additionally, you can connect third-party controllers to indirectly control the console through the webpage.
+Additionally, you can connect a third-party controller or keyboard to indirectly control the console through the webpage.
 
 remotePad will support more connection methods, such as directly controlling via USB-connected third-party controllers or through other protocols. If you're interested, feel free to check out [[Development]].
 
