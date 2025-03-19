@@ -81,3 +81,19 @@ So, what will happen when we configure the current user's UserId to one of the u
 ﻿The game controls will be entirely taken over by remotePad. Now, you can deploy a `remotePlay` service on your own using a capture card and port forwarding.
 
 Imagine this: you buy a capture card, expose remotePad's WebSocket service to the public internet, and then play local multiplayer games remotely with three friends via some screen-sharing tool. This could be considered an even more "Remote" Play than Sony's official RemotePlay.
+
+# Best Practices
+In the following text, we will refer to the user who opened the game as the `main user`.
+
+### Single Player Games
+This is not what remotePad was created for, but you can indeed use remotePad to play single-player games. You can modify the HTML client to implement controller macros, or use AI to drive taxis in GTA V, the possibilities are endless.
+
+By default, remotePad is not configured to play single-player games. You need to add the `main user's user ID` to the remotePad configuration file. Note that once configured this way, controllers connected to the PS4 will not work within the game.
+
+While it would be great if someone could develop a payload to allow starting and stopping the game over the network, until such a payload is available, you will still need a DS4 controller to start the game, as RemotePad cannot function on the system menu.
+
+### Local Multiplayer Games
+After installing remote_pad.prx, you can play local multiplayer games without any additional configuration. RemotePad will automatically take over any available user slots.
+
+This means that if you have only one controller connected to the PS4, and you enter a multiplayer game that supports up to four players, it will show four controllers.
+The first controller belong to the `main user`, and the remaining three will be RemotePad users', corresponding to pad0 to pad2 in the RemotePad HTML client.
