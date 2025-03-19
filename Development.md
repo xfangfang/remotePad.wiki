@@ -2,6 +2,27 @@
 
 By hooking certain functions, remotePad makes the game believe that additional controllers are connected to your console. It simulates the behavior of real controllers by transmitting controller data via WebSocket or USB.
 
+```mermaid
+---
+config:
+  look: handDrawn
+---
+flowchart TB
+ subgraph s1["Clients"]
+        n6["Web"]
+        n7["..."]
+  end
+    n2["Game"] <--> n3["RemotePad"]
+    n3 <--> n1["PS4 System"] & s1
+    n6@{ shape: rounded}
+    n7@{ shape: rounded}
+    n2@{ shape: rounded}
+    n3@{ shape: rounded}
+    n1@{ shape: rounded}
+    style n2 stroke:#000000,fill:transparent
+    style n1 fill:transparent,stroke:#000000
+```
+
 # Adapting to More Clients
 
 remotePad uses JSON-RPC over WebSocket as its communication protocol and provides a simple webpage by default to simulate a controller.
