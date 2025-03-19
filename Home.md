@@ -106,4 +106,6 @@ You can share the ps4 screen with your friends and invite up to three friends to
 2. If your router has a public IP address, you can simply expose the PS4's TCP port 4263 to the public.
 3. If you don't have a public IP address, you will need to use DDNS or other methods to expose port 4263.
 
-I have deployed frp on my own server and used it to reverse-proxy the PS4 port to the server. Based on my friend's description, the latency is between 0.5 and 1 second. Considering that I only used a $5 capture card and that screen sharing also introduces some delay, it should be playable for some non-action games.
+I have deployed frp on my own server and used it to reverse-proxy the PS4 port to the server.
+
+According to my friend's description, the latency is between 0.5 and 1 second. Considering that I only used a $5 capture card and that screen sharing also introduces some delay, this performance is acceptable. It should be playable for some non-action games.
