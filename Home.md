@@ -14,6 +14,12 @@ If you need to control all 4 players via remotePad or connect third-party contro
 # How to Use?
 Place `remote_pad.prx` in the `/data/GoldHEN/plugins` folder, then configure it by referring to the usage: [GoldHEN_Plugins#quick-start](https://github.com/GoldHEN/GoldHEN_Plugins_Repository?tab=readme-ov-file#quick-start)
 
+```ini
+; example /data/GoldHEN/plugins.ini
+[default]
+/data/GoldHEN/plugins/remote_pad.prx
+```
+
 After successfully installing remotePad, when you launch a game, a notification will pop up displaying the server address of remotePad. You can access the server using a browser on your phone or computer to remotely control the console. 
 
 Additionally, you can connect third-party controllers to indirectly control the console through the webpage.
