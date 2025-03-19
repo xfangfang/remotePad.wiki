@@ -97,3 +97,13 @@ After installing remote_pad.prx, you can play local multiplayer games without an
 
 This means that if you have only one controller connected to the PS4, and you enter a multiplayer game that supports up to four players, it will show four controllers.
 The first controller belong to the `main user`, and the remaining three will be RemotePad users', corresponding to pad0 to pad2 in the RemotePad HTML client.
+
+### Sharing Games with Friends
+
+You can share the ps4 screen with your friends and invite up to three friends to play online together.
+
+1. Use a capture card to share the PS4 screen through a screen-sharing tool with your friends.
+2. If your router has a public IP address, you can simply expose the PS4's TCP port 4263 to the public.
+3. If you don't have a public IP address, you will need to use DDNS or other methods to expose port 4263.
+
+I have deployed frp on my own server and used it to reverse-proxy the PS4 port to the server. Based on my friend's description, the latency is between 0.5 and 1 second. Considering that I only used a $5 capture card and that screen sharing also introduces some delay, it should be playable for some non-action games.
