@@ -8,6 +8,7 @@ This page supports everyone to submit game compatibility information. If you fin
 - [CUSA27237] Rabbids: Party of Legends
 - [CUSA31498] Street Fighter 6
 - [CUSA08643] Call of duty: WWII
+- [CUSA07208] Human Fall Flat (The controller's motion sensing is currently not supported now.)
 
 # Work with compatibility improvement operation
 - [CUSA20425] Sackboy: A Big Adventure
