@@ -13,7 +13,7 @@ This page supports everyone to submit game compatibility information. If you fin
 - [CUSA20425] Sackboy: A Big Adventure
 - [CUSA15280] Call of Duty: Modern warfare
 - [CUSA03005, CUSA02626] Call of Duty: Black Ops III
-- [CUSA07208] Human Fall Flat (The controller's motion sensing is currently not supported.)
+- [CUSA07208] Human Fall Flat
 
 
 # Games that do not support
