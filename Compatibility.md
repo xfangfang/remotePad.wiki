@@ -8,12 +8,12 @@ This page supports everyone to submit game compatibility information. If you fin
 - [CUSA27237] Rabbids: Party of Legends
 - [CUSA31498] Street Fighter 6
 - [CUSA08633] Call of duty: WWII
-- [CUSA07208] Human Fall Flat (The controller's motion sensing is currently not supported.)
 
 # Work with [compatibility improvement operation](https://github.com/xfangfang/remotePad/wiki#improving-game-compatibility)
 - [CUSA20425] Sackboy: A Big Adventure
 - [CUSA15280] Call of Duty: Modern warfare
 - [CUSA03005, CUSA02626] Call of Duty: Black Ops III
+- [CUSA07208] Human Fall Flat (The controller's motion sensing is currently not supported.)
 
 
 # Games that do not support
