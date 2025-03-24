@@ -7,8 +7,12 @@ This page supports everyone to submit game compatibility information. If you fin
 - [CUSA00265] Minecraft
 - [CUSA27237] Rabbids: Party of Legends
 - [CUSA31498] Street Fighter 6
+- [CUSA08643] Call of duty: WWII
 
 # Work with compatibility improvement operation
 - [CUSA20425] Sackboy: A Big Adventure
+- [CUSA15280] Call of Duty: Modern warfare
+- [CUSA03005, CUSA02626] Call of Duty: Black Ops III
+
 
 # Games that do not support
