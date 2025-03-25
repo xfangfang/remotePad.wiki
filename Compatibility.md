@@ -12,9 +12,9 @@ This page supports everyone to submit game compatibility information. If you fin
 - [CUSA33609] WRC Generations
 
 # Work with [compatibility improvement operation](https://github.com/xfangfang/remotePad/wiki#improving-game-compatibility)
-- [CUSA20425] Sackboy: A Big Adventure
 - [CUSA15280] Call of Duty: Modern warfare
 - [CUSA03005, CUSA02626] Call of Duty: Black Ops III
+- [CUSA20425] Sackboy: A Big Adventure
 
 
 # Games that do not support
