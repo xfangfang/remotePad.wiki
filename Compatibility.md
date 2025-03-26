@@ -3,6 +3,7 @@ This page supports everyone to submit game compatibility information. If you fin
 # Work out of the box
 - [CUSA08633] Call of duty: WWII
 - [CUSA16194] Dirt 5
+- [CUSA40327] EA Sports FA 24
 - [CUSA07208] Human Fall Flat
 - [CUSA16742] It Takes Two
 - [CUSA34255] Lego 2k Drive
