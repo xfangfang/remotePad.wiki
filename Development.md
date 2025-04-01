@@ -29,8 +29,10 @@ remotePad uses JSON-RPC over WebSocket as its communication protocol and provide
 
 Here is an example of a WebSocket message. You can use any WebSocket-enabled client to send this message to simulate a controller:
 
+1. Send gamepad data
+
 ```json
-{"id":1,"method":"u","params":[0,0,128,128,128,128,0,0]}
+{"method":"u","params":[0,0,128,128,128,128,0,0]}
 ```
 
 The eight numbers in the `params` array represent:
@@ -41,6 +43,56 @@ If multiple buttons are pressed simultaneously, you need to ADD their values tog
 2. The range for stick coordinates is 0~255, with 128 representing the center position.  
 3. The range for trigger buttons is 0~255, with 0 representing not pressed and 255 representing fully pressed.  
 4. Note: When pressing trigger buttons, you need to set the controller button values simultaneously; otherwise, the game might not recognize it correctly.
+
+2. Send notifications
+
+```json
+{"method":"notify","params":["hello world"]}
+```
+
+3. Get Information
+
+- sent to server
+```json
+{"id": 1, "method":"info","params":[]}
+```
+
+- received from server
+```json
+{"id": 1, "result": {"version": "1.2.0"} }
+```
+
+4. Get vibration data
+
+- received from server
+```json
+{"method":"v","params":[0, 0, 0]}
+```
+
+The three numbers in the `params` array represent:
+Controller index (0,1,2,3), Vibration for the large motor (0-255), Vibration for the small motor (0-255)
+
+5. Get light bar data
+
+- received from server
+```json
+{"method":"l","params":[0, 0, 0, 0]}
+```
+
+The four numbers in the `params` array represent:
+Controller index (0,1,2,3), R, G, B
+
+6. Reset light bar
+
+- received from server
+```json
+{"method":"rl","params":[0]}
+```
+
+The number in the `params` array represent:
+Controller index (0,1,2,3)
+
+0 for Blue, 1 for Red, 2 for Green, and 3 for Pink
 
 Now you can easily create a RemotePad client on devices like the Switch, PS Vita, 3DS, etc., or modify the existing web client to implement some interesting control methods.
 Feel free to submit an issue to share your creations with the community.
