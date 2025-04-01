@@ -46,11 +46,15 @@ If multiple buttons are pressed simultaneously, you need to ADD their values tog
 
 ### Send notifications
 
+Display a system notification on the PS4.
+
 ```json
 {"method":"notify","params":["hello world"]}
 ```
 
 ### Get Information
+
+To obtain information about the plugin, you can retrieve details such as the current plugin version after establishing the connection.
 
 - sent to server
 ```json
@@ -63,6 +67,8 @@ If multiple buttons are pressed simultaneously, you need to ADD their values tog
 ```
 
 ### Get vibration data
+
+It is recommended to set a timeout for each data to avoid the inability to stop the vibration due to packet loss.
 
 - received from server
 ```json
@@ -82,7 +88,7 @@ Controller index (0,1,2,3), Vibration for the large motor (0-255), Vibration for
 The four numbers in the `params` array represent:
 Controller index (0,1,2,3), R, G, B
 
-6. Reset light bar
+### Reset light bar
 
 - received from server
 ```json
@@ -92,7 +98,9 @@ Controller index (0,1,2,3), R, G, B
 The number in the `params` array represent:
 Controller index (0,1,2,3)
 
-0 for Blue, 1 for Red, 2 for Green, and 3 for Pink
+When a request to reset the controller's light bar color is received, restore the light bar to its default color. 0 for Blue, 1 for Red, 2 for Green, and 3 for Pink
+
+---
 
 Now you can easily create a RemotePad client on devices like the Switch, PS Vita, 3DS, etc., or modify the existing web client to implement some interesting control methods.
 Feel free to submit an issue to share your creations with the community.
