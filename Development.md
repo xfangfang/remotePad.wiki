@@ -29,7 +29,7 @@ remotePad uses JSON-RPC over WebSocket as its communication protocol and provide
 
 Here is an example of a WebSocket message. You can use any WebSocket-enabled client to send this message to simulate a controller:
 
-1. Send gamepad data
+### Send gamepad data
 
 ```json
 {"method":"u","params":[0,0,128,128,128,128,0,0]}
@@ -44,13 +44,13 @@ If multiple buttons are pressed simultaneously, you need to ADD their values tog
 3. The range for trigger buttons is 0~255, with 0 representing not pressed and 255 representing fully pressed.  
 4. Note: When pressing trigger buttons, you need to set the controller button values simultaneously; otherwise, the game might not recognize it correctly.
 
-2. Send notifications
+### Send notifications
 
 ```json
 {"method":"notify","params":["hello world"]}
 ```
 
-3. Get Information
+### Get Information
 
 - sent to server
 ```json
@@ -62,7 +62,7 @@ If multiple buttons are pressed simultaneously, you need to ADD their values tog
 {"id": 1, "result": {"version": "1.2.0"} }
 ```
 
-4. Get vibration data
+### Get vibration data
 
 - received from server
 ```json
@@ -72,7 +72,7 @@ If multiple buttons are pressed simultaneously, you need to ADD their values tog
 The three numbers in the `params` array represent:
 Controller index (0,1,2,3), Vibration for the large motor (0-255), Vibration for the small motor (0-255)
 
-5. Get light bar data
+### Get light bar data
 
 - received from server
 ```json
