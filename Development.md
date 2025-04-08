@@ -32,17 +32,24 @@ Here is an example of a WebSocket message. You can use any WebSocket-enabled cli
 ### Send gamepad data
 
 ```json
-{"method":"u","params":[0,0,128,128,128,128,0,0]}
+{"method":"u","params":[0,0,128,128,128,128,0,0,0]}
 ```
 
-The eight numbers in the `params` array represent:
-Controller index (0,1,2,3), controller button values, left stick's x, y coordinates, right stick's x, y coordinates, and the pressing states of L2 and R2.
+The 9 numbers in the `params` array represent:
 
-1. For controller button values, please refer to: [orbis/_types/pad.h](https://github.com/OpenOrbis/OpenOrbis-PS4-Toolchain/blob/6929bafac0b565692ed61e66032a79185ee9cf65/include/orbis/_types/pad.h#L15-L36)
-If multiple buttons are pressed simultaneously, you need to ADD their values together.  
-2. The range for stick coordinates is 0~255, with 128 representing the center position.  
-3. The range for trigger buttons is 0~255, with 0 representing not pressed and 255 representing fully pressed.  
-4. Note: When pressing trigger buttons, you need to set the controller button values simultaneously; otherwise, the game might not recognize it correctly.
+| No. | Item | Description |
+| --- | --- | --- |
+| 1 | Controller Index | 0, 1, 2, 3 |
+| 2 | Controller Button Values | Refer to [orbis/_types/pad.h](https://github.com/OpenOrbis/OpenOrbis-PS4-Toolchain/blob/6929bafac0b565692ed61e66032a79185ee9cf65/include/orbis/_types/pad.h#L15-L36). If multiple buttons are pressed simultaneously, add their values together. |
+| 3 | Left Stick's X Coordinate | Range: 0\~255, with 0 representing the left position. |
+| 4 | Left Stick's Y Coordinate | Range: 0\~255, with 0 representing the top position. |
+| 5 | Right Stick's X Coordinate | Range: 0\~255, with 0 representing the left position. |
+| 6 | Right Stick's Y Coordinate | Range: 0\~255, with 0 representing the top position. |
+| 7 | L2 Button Pressing State | Range: 0\~255, with 0 representing not pressed and 255 representing fully pressed. |
+| 8 | R2 Button Pressing State | Range: 0\~255, with 0 representing not pressed and 255 representing fully pressed. |
+| 9 | Touch Data Count | Range: 0\~2. When the count is 0, it indicates no touch. When the count is `N`, it is followed by `N` sets of touch data. Each set of touch data consists of three numbers: touch ID (0\~127), X coordinate (0\~1919), and Y coordinate (0\~941). |
+
+Note: When pressing trigger buttons, you need to set the controller button values simultaneously; otherwise, the game might not recognize it correctly.
 
 ### Send notifications
 
