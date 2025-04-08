@@ -124,6 +124,6 @@ For instance, if you want to implement a UDP-based protocol to minimize controll
 5. Add your `udpDriver` to the `padDrivers` list in `pad.c`.
 6. Configure `remote_pad.ini` to use your driver.
 
-Note1: You don't need to implement each function. All unimplemented functions will default to calling the corresponding functions in the dummy driver. For example, you don't need to implement `read` and `readState`, but simply call `pushPadData(...)`. This makes the implementation of the new driver much simpler. Basically, you only need to write the code related to communication.
+Note1: You don't need to implement every function. All unimplemented functions will default to calling the corresponding functions in the dummy driver. For example, you don't need to implement `read` and `readState`, but simply call `pushPadData(...)` when gamepad data comes. This makes the implementation of the new driver much simpler. Basically, you only need to write the code related to communication.
 
 Note2: All functions that need to be implemented may be called by different threads, but other parts of `remotePad` ensure that they are mutually exclusive. You don't need to set up mutexes yourself.
