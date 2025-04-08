@@ -49,7 +49,7 @@ The 9 numbers in the `params` array represent:
 | 8 | R2 Button Pressing State | Range: 0\~255, with 0 representing not pressed and 255 representing fully pressed. |
 | 9 | Touch Data Count | Range: 0\~2. When the count is 0, it indicates no touch. When the count is `N`, it is followed by `N` sets of touch data. Each set of touch data consists of three numbers: touch ID (0\~127), X coordinate (0\~1919), and Y coordinate (0\~941). |
 
-Note: When pressing trigger buttons, you need to set the controller button values simultaneously; otherwise, the game might not recognize it correctly.
+Note: When pressing trigger buttons (L2/R2), you need to set the controller button values simultaneously; otherwise, the game might not recognize it correctly.
 
 ### Send notifications
 
@@ -123,3 +123,7 @@ For instance, if you want to implement a UDP-based protocol to minimize controll
 4. Refer to `ws.c` to implement the remaining functions.
 5. Add your `udpDriver` to the `padDrivers` list in `pad.c`.
 6. Configure `remote_pad.ini` to use your driver.
+
+Note1: You don't need to implement each function. All unimplemented functions will default to calling the corresponding functions in the dummy driver. For example, you don't need to implement `read` and `readState`, but simply call `pushPadData(...)`. This makes the implementation of the new driver much simpler. Basically, you only need to write the code related to communication.
+
+Note2: All functions that need to be implemented may be called by different threads, but other parts of `remotePad` ensure that they are mutually exclusive. You don't need to set up mutexes yourself.
