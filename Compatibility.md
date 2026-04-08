@@ -11,7 +11,9 @@ This page supports everyone to submit game compatibility information. If you fin
 - [CUSA27237] Rabbids: Party of Legends
 - [CUSA31498] Street Fighter 6
 - [CUSA33609] WRC Generations
-
+- [CUSA00556] The Last Of Us™ Remastered
+- [CUSA10249] The Last Of Us™ Part 2
+- [CUSA00917] Uncharted 4
 # Work with [compatibility improvement operation](https://github.com/xfangfang/remotePad/wiki#improving-game-compatibility)
 - [CUSA15280] Call of Duty: Modern warfare
 - [CUSA03005, CUSA02626] Call of Duty: Black Ops III
@@ -19,3 +21,4 @@ This page supports everyone to submit game compatibility information. If you fin
 
 
 # Games that do not support
+- [CUSA47498] Balatro
